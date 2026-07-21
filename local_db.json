@@ -1,0 +1,44 @@
+[
+  {
+    "id": "5832b212-52ed-4e4a-bf2a-5cdb96ed8750",
+    "result": "Cancer",
+    "suggestion": "Segera periksa ke dokter!",
+    "createdAt": "2026-07-20T22:24:33.246Z"
+  },
+  {
+    "id": "35f3be3b-88db-4be1-88d9-485fe803118c",
+    "result": "Non-cancer",
+    "suggestion": "Penyakit kanker tidak terdeteksi.",
+    "createdAt": "2026-07-20T22:24:33.295Z"
+  },
+  {
+    "id": "517a19da-0364-4098-8a97-6374a6636117",
+    "result": "Non-cancer",
+    "suggestion": "Penyakit kanker tidak terdeteksi.",
+    "createdAt": "2026-07-20T22:24:33.371Z"
+  },
+  {
+    "id": "2f736aa8-59ef-4b18-9890-76f6127a100f",
+    "result": "Cancer",
+    "suggestion": "Segera periksa ke dokter!",
+    "createdAt": "2026-07-20T22:25:05.987Z"
+  },
+  {
+    "id": "ae80f90d-46df-4304-990b-536d158fdac2",
+    "result": "Non-cancer",
+    "suggestion": "Penyakit kanker tidak terdeteksi.",
+    "createdAt": "2026-07-20T22:25:06.037Z"
+  },
+  {
+    "id": "8d206d06-795d-42e5-ae86-7c632d89535b",
+    "result": "Cancer",
+    "suggestion": "Segera periksa ke dokter!",
+    "createdAt": "2026-07-20T22:25:36.467Z"
+  },
+  {
+    "id": "1995ce78-fa78-4feb-a9e1-ebaa6922a638",
+    "result": "Non-cancer",
+    "suggestion": "Penyakit kanker tidak terdeteksi.",
+    "createdAt": "2026-07-20T22:25:36.515Z"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "backend-service-url": "https://asclepius-backend-62129953790.asia-southeast1.run.app",
+  "frontend-service-url": "https://submissionmlgc-mridho.as.r.appspot.com",
+  "project-id": "submissionmlgc-mridho",
+  "bucket-name": "submissionmlgc-mridho-model"
+}
